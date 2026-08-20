@@ -23,7 +23,7 @@ version: '3.8'
 services:
   code-server:
     container_name: "code-server-a1l1q1-react-${EmployeeNo}"
-    image: "sankarkg/level-one-test:latest"
+    image: "krishnapriyap/level-one-test:latest"
     ports:
       - "${dockerPort}:8080"
       - "${outputPort}:5173"
