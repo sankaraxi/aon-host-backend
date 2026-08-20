@@ -24,7 +24,7 @@ version: '3.8'
 services:
   code-server:
     container_name: "${CONTAINER_NAME}"
-    image: "sankarkg/level-one-test:latest"
+    image: "krishnapriyap/level-one-test:latest"
     ports:
       - "${DOCKER_PORT}:8080"
       - "${OUTPUT_PORT}:5173"
